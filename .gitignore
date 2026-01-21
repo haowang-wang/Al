@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+.ipynb_checkpoints/
+node_modules/
+dist/
+build/
+*.log
+.vscode/
+.idea/
+.venv/
+venv/
+env/
+
